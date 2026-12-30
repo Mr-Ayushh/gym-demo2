@@ -1189,7 +1189,8 @@
 <div id="sheet" hidden class="absolute inset-0 z-40 flex flex-col justify-end"><div id="sheet-scrim" class="absolute inset-0 bg-on-surface/40"></div><div role="dialog" aria-modal="true" aria-labelledby="sheet-title" class="relative bg-surface rounded-t-xl max-h-[85%] flex flex-col"><div class="flex items-center justify-between gap-3 px-page-margin py-3 border-b border-outline-variant"><h2 id="sheet-title" class="font-headline text-headline-sm"></h2><button type="button" id="sheet-close" aria-label="Close" class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant inline-flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span></button></div><div id="sheet-body" class="overflow-y-auto px-page-margin py-4"></div></div></div>
 <div id="toast" role="status" hidden class="absolute left-4 right-4 bottom-24 z-50 rounded-lg bg-on-surface text-surface font-label text-label-md px-4 py-3 text-center"></div></div><button type="button" id="play" data-play aria-label="Play prototype full screen" title="Play"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Play</span></button><button type="button" id="present-exit" aria-label="Exit full screen">Exit</button></div>
 <script>const ROLE='member'</script>
-<script>(function(){
+<script>(function(){const V='c887b8dbbe';if(!/^http/.test(location.protocol))return;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():V).then(t=>{t=t.trim();const u=new URL(location.href);if(/^\w+$/.test(t)&&t!==V&&u.searchParams.get('v')!==t){u.searchParams.set('v',t);location.replace(u)}}).catch(()=>{})})();
+(function(){
 const K='gymdemo2',Z=()=>({epoch:Date.now(),day:0,qr:1,ins:[],pay:{status:'due',amount:4500,utr:''},ptReq:0,ptAdd:0});
 let st;const fns=[];
 function read(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
