@@ -42,9 +42,9 @@ footer{padding:0 20px 16px;display:flex;gap:8px;justify-content:center;flex-wrap
 <main><div><div id="q" style="margin:auto"></div><h2 style="margin-top:16px">Scan to check in</h2><p class="m">Open the member app and tap Attendance</p><p id="c" class="m"></p></div><section id="l"></section></main>
 <footer><button class="s" id="n">Next day (demo)</button><a class="b s" id="h" href="./">All three demos</a></footer>
 <div id="w" role="status" hidden><h2>Welcome, Ayush!</h2><p id="t"></p></div>
-<script>(function(){const V='81df47a13a';if(!/^http/.test(location.protocol))return;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():V).then(t=>{t=t.trim();const u=new URL(location.href);if(/^\w+$/.test(t)&&t!==V&&u.searchParams.get('v')!==t){u.searchParams.set('v',t);location.replace(u)}}).catch(()=>{})})();
+<script>(function(){const V='20a7ad9043';if(!/^http/.test(location.protocol))return;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():V).then(t=>{t=t.trim();const u=new URL(location.href);if(/^\w+$/.test(t)&&t!==V&&u.searchParams.get('v')!==t){u.searchParams.set('v',t);location.replace(u)}}).catch(()=>{})})();
 (function(){
-const K='gymdemo2',Z=()=>({epoch:Date.now(),day:0,qr:1,ins:[],pay:{status:'due',amount:4500,utr:''},ptReq:0,ptAdd:0});
+const K='gymdemo2',Z=()=>({epoch:Date.now(),day:0,qr:1,ins:[],pay:{status:'due',amount:4500,utr:''},ptReq:0,ptAdd:0,ptNo:0,seen:[]});
 let st;const fns=[];
 function read(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
 function write(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}

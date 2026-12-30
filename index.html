@@ -37,12 +37,12 @@ main{max-width:1290px;margin:auto;padding:0 20px 24px;display:grid;gap:16px}
 .c{background:#F7F8F6;border-radius:20px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:14px}.c h2{font-size:20px;line-height:26px}.c p{color:#5C645E}iframe{display:none}
 @media(min-width:1120px){main{grid-template-columns:repeat(3,minmax(0,390px));justify-content:space-between;gap:20px}.c{background:none;padding:0 4px 12px;border-radius:0}.c p{font-size:13px}iframe{display:block;width:100%;height:max(520px,calc(100dvh - 190px));max-height:844px;border:0;border-radius:28px;box-shadow:0 0 0 6px #202521;background:#F7F8F6}}</style></head><body>
 <header><div><h1>MrAyushFit</h1><p>Three linked prototypes with sample data. Today in the demo: <b id="d"></b></p></div><div class="a"><button class="s" id="n">Next day, new QR</button><button class="s" id="r">Restart demo</button></div></header>
-<main><section><div class="c"><div><h2>Member app</h2><p>Dashboard, attendance, PT</p></div><a class="b" href="member.html?v=81df47a13a&amp;play">Play</a></div><iframe title="Member app" data-src="member.html?v=81df47a13a"></iframe></section>
-<section><div class="c"><div><h2>QR display</h2><p>The screen at the gym</p></div><a class="b" href="scanner.html?v=81df47a13a">Play</a></div><iframe title="QR display" data-src="scanner.html?v=81df47a13a"></iframe></section>
-<section><div class="c"><div><h2>Admin app</h2><p>Members, payments, PT</p></div><a class="b" href="admin.html?v=81df47a13a&amp;play">Play</a></div><iframe title="Admin app" data-src="admin.html?v=81df47a13a"></iframe></section></main>
-<script>(function(){const V='81df47a13a';if(!/^http/.test(location.protocol))return;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():V).then(t=>{t=t.trim();const u=new URL(location.href);if(/^\w+$/.test(t)&&t!==V&&u.searchParams.get('v')!==t){u.searchParams.set('v',t);location.replace(u)}}).catch(()=>{})})();
+<main><section><div class="c"><div><h2>Member app</h2><p>Dashboard, attendance, PT</p></div><a class="b" href="member.html?v=20a7ad9043&amp;play">Play</a></div><iframe title="Member app" data-src="member.html?v=20a7ad9043"></iframe></section>
+<section><div class="c"><div><h2>QR display</h2><p>The screen at the gym</p></div><a class="b" href="scanner.html?v=20a7ad9043">Play</a></div><iframe title="QR display" data-src="scanner.html?v=20a7ad9043"></iframe></section>
+<section><div class="c"><div><h2>Admin app</h2><p>Members, payments, PT</p></div><a class="b" href="admin.html?v=20a7ad9043&amp;play">Play</a></div><iframe title="Admin app" data-src="admin.html?v=20a7ad9043"></iframe></section></main>
+<script>(function(){const V='20a7ad9043';if(!/^http/.test(location.protocol))return;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():V).then(t=>{t=t.trim();const u=new URL(location.href);if(/^\w+$/.test(t)&&t!==V&&u.searchParams.get('v')!==t){u.searchParams.set('v',t);location.replace(u)}}).catch(()=>{})})();
 (function(){
-const K='gymdemo2',Z=()=>({epoch:Date.now(),day:0,qr:1,ins:[],pay:{status:'due',amount:4500,utr:''},ptReq:0,ptAdd:0});
+const K='gymdemo2',Z=()=>({epoch:Date.now(),day:0,qr:1,ins:[],pay:{status:'due',amount:4500,utr:''},ptReq:0,ptAdd:0,ptNo:0,seen:[]});
 let st;const fns=[];
 function read(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}}
 function write(){try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
